@@ -324,6 +324,7 @@ export const internships: Experience[] = [
       "Participation au développement et à la maintenance de solutions e-commerce pour PrestaShop et Shopify au sein de l’agence Prestarocket, spécialisée dans le commerce en ligne.",
       "Développement de modules PrestaShop et d’outils Symfony facilitant la gestion de boutiques Shopify, en exploitant l’API GraphQL pour manipuler leurs données et automatiser certaines opérations.",
       "Rédaction de la documentation technique d’un module PrestaShop inachevé afin de faciliter sa reprise par un autre développeur.",
+      "Utilisation d’outils d’assistance par IA pour explorer des solutions et comprendre du code, en veillant à pouvoir vérifier et maintenir les changements proposés.",
       "Découverte de Docker et approfondissement des compétences en PHP et en développement d’applications web."
     ],
     mainDifficulty: "Travailler durant les 5 vagues de chaleur",
@@ -334,7 +335,7 @@ export const internships: Experience[] = [
     date: "18 mars – 28 juin 2024",
     details: [
       "Contribution à l’évolution et à la maintenance de Skillosi, application SIRH interne dédiée à la gestion de carrière des collaborateurs.",
-      "Intervention au sein d’une équipe sur le back-end Java avec Spring Boot, le front-end Vue.js et la base de données PostgreSQL.",
+      "Intervention au sein d’une équipe sur une API REST et plusieurs couches de l’application : back-end Java avec Spring Boot, front-end Vue.js et base de données PostgreSQL.",
       "Participation à la mise en place d’un historique des contrats ainsi qu’à l’évolution de la gestion des données et des droits d’accès.",
       "Expérience sur une application existante et sur plusieurs couches, de la base de données à l’interface."
     ],
@@ -361,6 +362,7 @@ export const projects: Project[] = [
     date: "Été 2025",
     description: [
       "Création d’un site professionnel pour une coach de vie.",
+      "Mise en place de vérifications ESLint automatisées et d’un déploiement déclenché après la fusion sur la branche principale.",
       "Mises à jour occasionnelles.",
       "Travail indépendant."
     ],
@@ -375,6 +377,7 @@ export const projects: Project[] = [
     date: "Août 2023 – mars 2024",
     description: [
       "Version plus structurée et optimisée de « Evolution1 », avec des fonctionnalités supplémentaires.",
+      "Attention portée à la lisibilité, à la documentation et aux tests unitaires JUnit, exécutés automatiquement à chaque push.",
       "Projet personnel."
     ],
     technologies: ["Java", "Git", "Gradle"],
@@ -387,7 +390,7 @@ export const projects: Project[] = [
     title: "Projet Evolution1",
     date: "Novembre 2022 – avril 2023",
     description: [
-      "Modélisation de réseaux de neurones et implémentation d’algorithmes de sélection en recréant des outils de base.",
+      "Modélisation de réseaux de neurones et implémentation d’algorithmes de sélection en recréant des outils de base, avec des tests unitaires JUnit.",
       "Projet personnel."
     ],
     technologies: ["Java", "Git"],

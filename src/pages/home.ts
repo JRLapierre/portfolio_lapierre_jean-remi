@@ -48,6 +48,12 @@ export function renderHome(): string {
           J'interviens sur les différentes couches d'une application :
           interfaces, logique métier, API et bases de données.
         </p>
+
+        <p>
+          J'aime résoudre des problèmes techniques en comprenant le besoin auquel
+          répond le logiciel. Je porte une attention particulière à la lisibilité,
+          aux tests et à la documentation pour faciliter sa maintenance.
+        </p>
       </article>
 
       <article class="content-card">
